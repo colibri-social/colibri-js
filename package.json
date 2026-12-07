@@ -1,0 +1,18 @@
+{
+  "name": "colibri-js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.3",
+  "dependencies": {
+    "@atcute/client": "^6.0.0",
+    "@atcute/password-session": "^2.0.0",
+    "@atcute/space-client": "^0.1.0"
+  }
+}
